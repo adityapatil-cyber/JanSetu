@@ -1,0 +1,8 @@
+{
+  "name": "Remix JanSetu",
+  "description": "A multilingual AI-powered platform providing easy access to official Indian government schemes, policies, and interactive assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
